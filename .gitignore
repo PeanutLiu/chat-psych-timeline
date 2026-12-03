@@ -1,0 +1,28 @@
+# Local chat logs, slices & analysis reports — never commit real private data
+output/
+out/
+reports/
+chunks/
+scratch/
+*.chat.json
+*.chat.jsonl
+*全量*.json
+*聊天记录*
+*report*.md
+!fixtures/
+!fixtures/**
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
